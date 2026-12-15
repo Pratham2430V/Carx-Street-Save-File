@@ -1,0 +1,175 @@
+{
+    "$version": 2,
+    "graphics": {
+        "vsync": {
+            "value": 0
+        },
+        "windowMode": {
+            "value": 0
+        },
+        "resolution": {
+            "value": {
+                "x": 1920,
+                "y": 1200
+            }
+        },
+        "maxFramerate": 90,
+        "textureQuality": {
+            "value": 1
+        },
+        "foliageDrawDistance": {
+            "value": 256
+        },
+        "environmentDrawDistance": {
+            "value": 256
+        },
+        "foliageMaxLODLevel": null,
+        "environmentMaxLODLevel": null,
+        "quality": {
+            "value": 2
+        },
+        "shadowQuality": {
+            "value": 1
+        },
+        "contactShadowsEnabled": {
+            "value": 1
+        },
+        "iblQuality": {
+            "value": 1
+        },
+        "ssrQuality": {
+            "value": 1
+        },
+        "postProcessQuality": {
+            "value": 1
+        },
+        "antiAliasingSettings": {
+            "value": 2
+        },
+        "temporalUpsamplingSettings": {
+            "value": 100
+        },
+        "screenGlitchEnabled": true,
+        "carLightShadows": true,
+        "enemyCarLightShadows": true,
+        "otherPlayersCarLightShadows": false,
+        "otherPlayersSkidmarks": false,
+        "blurSettings": true,
+        "filmGrain": {
+            "value": 0
+        },
+        "brightness": 0.5,
+        "advancedSmokeEnabled": true,
+        "playerSmokeDensity": 10,
+        "opponentSmokeDensity": 4,
+        "weatherEnabled": null
+    },
+    "graphicPreset": {
+        "graphicPresetMode": null,
+        "graphicsConfigurationPreset": {
+            "value": 1
+        }
+    },
+    "sound": {
+        "master": 80,
+        "effects": 80,
+        "music": 80,
+        "engine": 80,
+        "ui": 80,
+        "tires": 80,
+        "ambient": 80,
+        "dialogues": 80
+    },
+    "controls": {
+        "gearShiftType": {
+            "value": 0
+        },
+        "binds": "",
+        "bindsMap": {
+            "CarControl": "",
+            "CarControlCamera": "",
+            "RaceControl": "",
+            "RadialMenu": "",
+            "BattleRoyal": "",
+            "BattleRoyalPlayersTable": "",
+            "BattleRoyalOpenPlayersTable": ""
+        },
+        "clutchMode": {
+            "value": 0
+        },
+        "wheel": {
+            "ffbStrength": 0.5,
+            "ffPredictTime": 0.5
+        },
+        "gamepadSteerVersion": false,
+        "steerSTABK": 100,
+        "steerSTABKlim": 0,
+        "steeringHelper": {
+            "value": 2
+        },
+        "vibrationParams": {
+            "commonVibration": true,
+            "vibrationPower": 50,
+            "slipVibration": true,
+            "slipVibrationPower": 100,
+            "adaptiveTriggers": true,
+            "suspensionVibrationPower": 100,
+            "collisionVibrationPower": 100,
+            "surfaceVibrationPower": 100,
+            "engineVibrationPower": 100,
+            "shiftingVibrationPower": 100
+        }
+    },
+    "hud": {
+        "controlsAxisDisplayEnabled": false
+    },
+    "game": {
+        "language": {
+            "value": 1000
+        },
+        "difficulty": {
+            "value": 0
+        },
+        "fpsDisplay": false,
+        "perfectLine": true,
+        "showHUD": true,
+        "showHUDNotifications": true,
+        "showOtherPlayersInRaceOffline": false,
+        "showOtherPlayersInRaceOnline": true,
+        "showOtherPlayersInLeaderboard": true,
+        "traffic": {
+            "value": 0
+        },
+        "trafficMultiplayerEnable": true,
+        "trafficMultiplayerCollisionEnable": false,
+        "autoreplaceTires": true,
+        "chatDisplayEnabled": true,
+        "showVinyls": true,
+        "showSubtitles": true,
+        "measure": {
+            "value": 0
+        },
+        "crossplatformEnable": true,
+        "rainPhysicsChange": false,
+        "autoWeatherChange": false,
+        "fixedWeatherType": {
+            "value": 0
+        },
+        "autoTimeChange": false,
+        "fixedTimeOfDay": 12
+    },
+    "camera": {
+        "cockpitFov": 60,
+        "hoodFov": 65,
+        "bumperFov": 70,
+        "thirdPersonFov": 45,
+        "thirdPerson2Fov": 55,
+        "thirdPerson3Fov": 70,
+        "trackedObjectOffsetZ": 1.7,
+        "showWheel": true,
+        "showDriver": true,
+        "visualWheelAngle": {
+            "value": 900
+        }
+    }
+}
