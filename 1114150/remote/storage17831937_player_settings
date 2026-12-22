@@ -1,8 +1,8 @@
 {
-    "$version": 2,
+    "$version": 5,
     "graphics": {
         "vsync": {
-            "value": 0
+            "value": 2
         },
         "windowMode": {
             "value": 0
@@ -18,36 +18,45 @@
             "value": 1
         },
         "foliageDrawDistance": {
-            "value": 256
+            "value": 192
         },
         "environmentDrawDistance": {
-            "value": 256
+            "value": 192
         },
         "foliageMaxLODLevel": null,
         "environmentMaxLODLevel": null,
         "quality": {
             "value": 2
         },
+        "volumetricLightingQuality": {
+            "value": 2
+        },
         "shadowQuality": {
-            "value": 1
+            "value": 2
         },
         "contactShadowsEnabled": {
-            "value": 1
+            "value": 0
         },
         "iblQuality": {
             "value": 1
         },
         "ssrQuality": {
-            "value": 1
+            "value": 4
         },
         "postProcessQuality": {
-            "value": 1
-        },
-        "antiAliasingSettings": {
             "value": 2
         },
+        "antiAliasingSettings": {
+            "value": 3
+        },
         "temporalUpsamplingSettings": {
-            "value": 100
+            "value": 65
+        },
+        "upscaler": {
+            "value": 0
+        },
+        "upscalerQuality": {
+            "value": 3
         },
         "screenGlitchEnabled": true,
         "carLightShadows": true,
@@ -59,6 +68,7 @@
             "value": 0
         },
         "brightness": 0.5,
+        "lensRainDropsEnabled": true,
         "advancedSmokeEnabled": true,
         "playerSmokeDensity": 10,
         "opponentSmokeDensity": 4,
@@ -67,7 +77,7 @@
     "graphicPreset": {
         "graphicPresetMode": null,
         "graphicsConfigurationPreset": {
-            "value": 1
+            "value": 4
         }
     },
     "sound": {
@@ -92,7 +102,8 @@
             "RadialMenu": "",
             "BattleRoyal": "",
             "BattleRoyalPlayersTable": "",
-            "BattleRoyalOpenPlayersTable": ""
+            "BattleRoyalOpenPlayersTable": "",
+            "Common": ""
         },
         "clutchMode": {
             "value": 0
@@ -121,7 +132,136 @@
         }
     },
     "hud": {
-        "controlsAxisDisplayEnabled": false
+        "controlsAxisDisplayEnabled": false,
+        "showDashboard": true,
+        "showMinimap": true,
+        "showDrivingPoints": true,
+        "showCurrency": true,
+        "showTurbo": true,
+        "showTires": true,
+        "showMapButtons": true,
+        "showStreetNet": true,
+        "showStreetPass": true,
+        "showHeadToHead": true,
+        "showCarNotifications": true,
+        "showGodVoice": true,
+        "showFreerideActivityResult": true,
+        "showSpeedLeagueTimer": true,
+        "showEliteTournamentTasks": true,
+        "showClubSprintPosition": true,
+        "showClubSprintProgress": true,
+        "showClubSprintTime": true,
+        "showClubRingPosition": true,
+        "showClubRingProgress": true,
+        "showClubRingTime": true,
+        "showDriftPosition": true,
+        "showDriftProgress": true,
+        "showDriftTime": true,
+        "showGymkhanaPosition": true,
+        "showGymkhanaProgress": true,
+        "showGymkhanaTime": true,
+        "widgetLayouts": {
+            "16:10": {
+                "$type": "CarX.Street.Settings.Serialization.ClientSettingsData+HudWidgetLayoutData, Assembly-CSharp",
+                "widgetTransforms": {},
+                "widgetVisibility": {
+                    "showMinimap": true,
+                    "showMapButtons": true,
+                    "showTires": true,
+                    "showDashboard": true,
+                    "showTurbo": true,
+                    "controlsAxisDisplayEnabled": false,
+                    "showDrivingPoints": true,
+                    "showCurrency": true,
+                    "showStreetNet": true,
+                    "showStreetPass": true,
+                    "showSpeedLeagueTimer": true,
+                    "showHeadToHead": true,
+                    "showCarNotifications": true,
+                    "showGodVoice": true,
+                    "showClubSprintPosition": true,
+                    "showClubSprintProgress": true,
+                    "showClubSprintTime": true,
+                    "showClubRingPosition": true,
+                    "showClubRingProgress": true,
+                    "showClubRingTime": true,
+                    "showDriftPosition": true,
+                    "showDriftProgress": true,
+                    "showDriftTime": true,
+                    "showGymkhanaPosition": true,
+                    "showGymkhanaProgress": true,
+                    "showGymkhanaTime": true,
+                    "chatDisplayEnabled": true
+                }
+            },
+            "4:3": {
+                "$type": "CarX.Street.Settings.Serialization.ClientSettingsData+HudWidgetLayoutData, Assembly-CSharp",
+                "widgetTransforms": {},
+                "widgetVisibility": {
+                    "showMinimap": true,
+                    "showMapButtons": true,
+                    "showTires": true,
+                    "showDashboard": true,
+                    "showTurbo": true,
+                    "controlsAxisDisplayEnabled": false,
+                    "showDrivingPoints": true,
+                    "showCurrency": true,
+                    "showStreetNet": true,
+                    "showStreetPass": true,
+                    "showSpeedLeagueTimer": true,
+                    "showHeadToHead": true,
+                    "showCarNotifications": true,
+                    "showGodVoice": true,
+                    "showClubSprintPosition": true,
+                    "showClubSprintProgress": true,
+                    "showClubSprintTime": true,
+                    "showClubRingPosition": true,
+                    "showClubRingProgress": true,
+                    "showClubRingTime": true,
+                    "showDriftPosition": true,
+                    "showDriftProgress": true,
+                    "showDriftTime": true,
+                    "showGymkhanaPosition": true,
+                    "showGymkhanaProgress": true,
+                    "showGymkhanaTime": true,
+                    "chatDisplayEnabled": true
+                }
+            },
+            "16:9": {
+                "$type": "CarX.Street.Settings.Serialization.ClientSettingsData+HudWidgetLayoutData, Assembly-CSharp",
+                "widgetTransforms": {},
+                "widgetVisibility": {
+                    "showMinimap": true,
+                    "showMapButtons": true,
+                    "showTires": true,
+                    "showDashboard": true,
+                    "showTurbo": true,
+                    "controlsAxisDisplayEnabled": false,
+                    "showDrivingPoints": true,
+                    "showCurrency": true,
+                    "showStreetNet": true,
+                    "showStreetPass": true,
+                    "showSpeedLeagueTimer": true,
+                    "showHeadToHead": true,
+                    "showCarNotifications": true,
+                    "showGodVoice": true,
+                    "showClubSprintPosition": true,
+                    "showClubSprintProgress": true,
+                    "showClubSprintTime": true,
+                    "showClubRingPosition": true,
+                    "showClubRingProgress": true,
+                    "showClubRingTime": true,
+                    "showDriftPosition": true,
+                    "showDriftProgress": true,
+                    "showDriftTime": true,
+                    "showGymkhanaPosition": true,
+                    "showGymkhanaProgress": true,
+                    "showGymkhanaTime": true,
+                    "chatDisplayEnabled": true
+                }
+            }
+        },
+        "layoutAspectKey": "16:10"
     },
     "game": {
         "language": {
@@ -133,13 +273,15 @@
         "fpsDisplay": false,
         "perfectLine": true,
         "showHUD": true,
-        "showHUDNotifications": true,
-        "showOtherPlayersInRaceOffline": false,
+        "showOtherPlayersInRaceOffline": true,
         "showOtherPlayersInRaceOnline": true,
         "showOtherPlayersInLeaderboard": true,
+        "showPlayerNames": false,
         "traffic": {
             "value": 0
         },
+        "showApartmentCars": false,
+        "showLocationObjectPillars": true,
         "trafficMultiplayerEnable": true,
         "trafficMultiplayerCollisionEnable": false,
         "autoreplaceTires": true,
@@ -150,26 +292,31 @@
             "value": 0
         },
         "crossplatformEnable": true,
-        "rainPhysicsChange": false,
+        "humidityPhysicsChange": false,
         "autoWeatherChange": false,
         "fixedWeatherType": {
             "value": 0
         },
-        "autoTimeChange": false,
-        "fixedTimeOfDay": 12
+        "weatherTheme": {
+            "value": 2
+        },
+        "autoTimeChange": true,
+        "fixedTimeOfDay": 12,
+        "enableLightning": true,
+        "freerideActivitiesEnabled": true
     },
     "camera": {
-        "cockpitFov": 60,
-        "hoodFov": 65,
-        "bumperFov": 70,
-        "thirdPersonFov": 45,
-        "thirdPerson2Fov": 55,
-        "thirdPerson3Fov": 70,
-        "trackedObjectOffsetZ": 1.7,
-        "showWheel": true,
-        "showDriver": true,
         "visualWheelAngle": {
             "value": 900
-        }
+        },
+        "comfortMode": {
+            "value": 0
+        },
+        "comfortShake": 100,
+        "comfortMotion": 100,
+        "comfortHorizonLock": 0,
+        "camerasEnabled": {},
+        "globalParameters": {},
+        "carParameters": {}
     }
 }
