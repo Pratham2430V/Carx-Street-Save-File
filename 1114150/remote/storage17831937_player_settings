@@ -5,7 +5,7 @@
             "value": 2
         },
         "windowMode": {
-            "value": 0
+            "value": 1
         },
         "resolution": {
             "value": {
@@ -47,13 +47,13 @@
             "value": 2
         },
         "antiAliasingSettings": {
-            "value": 3
+            "value": 0
         },
         "temporalUpsamplingSettings": {
-            "value": 65
+            "value": 100
         },
         "upscaler": {
-            "value": 0
+            "value": 1
         },
         "upscalerQuality": {
             "value": 3
@@ -276,11 +276,11 @@
         "showOtherPlayersInRaceOffline": true,
         "showOtherPlayersInRaceOnline": true,
         "showOtherPlayersInLeaderboard": true,
-        "showPlayerNames": false,
+        "showPlayerNames": true,
         "traffic": {
             "value": 0
         },
-        "showApartmentCars": false,
+        "showApartmentCars": true,
         "showLocationObjectPillars": true,
         "trafficMultiplayerEnable": true,
         "trafficMultiplayerCollisionEnable": false,
@@ -298,9 +298,9 @@
             "value": 0
         },
         "weatherTheme": {
-            "value": 2
+            "value": 0
         },
-        "autoTimeChange": true,
+        "autoTimeChange": false,
         "fixedTimeOfDay": 12,
         "enableLightning": true,
         "freerideActivitiesEnabled": true
